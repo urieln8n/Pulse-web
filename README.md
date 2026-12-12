@@ -13,3 +13,4 @@ En esta carpeta:
 
 ## Cambiar algo después
 Edita `public/index.html` y vuelve a ejecutar `npx wrangler deploy`.
+
