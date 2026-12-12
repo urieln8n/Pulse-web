@@ -1,0 +1,12 @@
+{
+  // Web de Pulse NFC Studio (HTML estático, sin build).
+  // En Cloudflare: Build command VACÍO · Deploy command: npx wrangler deploy
+  "name": "pulse-web",
+  "compatibility_date": "2026-12-12",
+  "assets": {
+    "directory": "./public/"
+  },
+  "routes": [
+    { "pattern": "pulse.andresrendon.com", "custom_domain": true }
+  ]
+}
